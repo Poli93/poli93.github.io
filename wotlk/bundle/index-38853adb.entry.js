@@ -1,0 +1,2 @@
+import"./index-6d46f689.chunk.js";import{ax as s,eP as a}from"./detailed_results-baa6ff67.chunk.js";s.get();const d=new URLSearchParams(window.location.search);d.has("cssClass")&&document.body.classList.add(d.get("cssClass"));d.has("isIndividualSim")&&document.body.classList.add("individual-sim"),document.body.classList.add("new-tab"),new a(document.body);
+//# sourceMappingURL=index-38853adb.entry.js.map

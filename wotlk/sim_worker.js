@@ -613,6 +613,7 @@ addEventListener('message', async (e) => {
 		}],
 		['statWeights', statWeights],
 		['raidSimRequestSplit', raidSimRequestSplit],
+		['bulkSimCandidates', bulkSimCandidates],
 		['raidSimResultCombination', raidSimResultCombination],
 		['statWeightRequests', statWeightRequests],
 		['statWeightCompute', statWeightCompute],

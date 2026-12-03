@@ -1,2 +1,0 @@
-import"./index-6d46f689.chunk.js";import{S as s,T as a}from"./detailed_results-baa6ff67.chunk.js";import{S as e,P as t}from"./preset_utils-a858aa3d.chunk.js";import{F as n}from"./sim-6a329517.chunk.js";import"./suggest_gems_action-46dda7e4.chunk.js";import"./apl_utils-35046da0.chunk.js";const r=new e,i=new t(s.SpecFeralDruid,r);r.raid.setPlayer(a.nextEventID(),0,i),new n(document.body,i);
-//# sourceMappingURL=index-5d5c9411.entry.js.map

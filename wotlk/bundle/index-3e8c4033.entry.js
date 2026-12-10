@@ -1,2 +1,0 @@
-import"./index-1cb7fd3b.chunk.js";import{S as s,T as e}from"./detailed_results-f6df23c5.chunk.js";import{S as t,P as n}from"./preset_utils-f6293433.chunk.js";import{S as o}from"./sim-f918a607.chunk.js";import"./suggest_gems_action-d34e6c10.chunk.js";const r=new t,c=new n(s.SpecShadowPriest,r);r.raid.setPlayer(e.nextEventID(),0,c),new o(document.body,c);
-//# sourceMappingURL=index-3e8c4033.entry.js.map

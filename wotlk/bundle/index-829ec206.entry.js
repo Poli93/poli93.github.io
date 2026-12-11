@@ -1,2 +1,0 @@
-import"./index-1cb7fd3b.chunk.js";import{S as e,T as s}from"./detailed_results-520f8ade.chunk.js";import{S as t,P as n}from"./preset_utils-1cce25d8.chunk.js";import{D as c}from"./sim-14af0a98.chunk.js";import"./suggest_gems_action-78c1edcf.chunk.js";const a=new t,i=new n(e.SpecDeathknight,a);a.raid.setPlayer(s.nextEventID(),0,i),new c(document.body,i);
-//# sourceMappingURL=index-829ec206.entry.js.map

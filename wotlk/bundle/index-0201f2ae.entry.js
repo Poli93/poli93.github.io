@@ -1,2 +1,0 @@
-import"./index-1cb7fd3b.chunk.js";import{S as e,T as s}from"./detailed_results-3d1685e4.chunk.js";import{S as n,P as t}from"./preset_utils-b1c592de.chunk.js";import{F as a}from"./sim-233a2ab5.chunk.js";import"./suggest_gems_action-04f2b285.chunk.js";import"./apl_utils-e57edde9.chunk.js";const i=new n,r=new t(e.SpecFeralTankDruid,i);r.enableHealing(),i.raid.setPlayer(s.nextEventID(),0,r),new a(document.body,r);
-//# sourceMappingURL=index-0201f2ae.entry.js.map

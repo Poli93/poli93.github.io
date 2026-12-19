@@ -1,2 +1,0 @@
-import"./index-1cb7fd3b.chunk.js";import{S as s,T as e}from"./detailed_results-143537da.chunk.js";import{S as t,P as n}from"./preset_utils-af132c46.chunk.js";import{W as r}from"./sim-bfc914c3.chunk.js";import"./suggest_gems_action-0def7f16.chunk.js";import"./deep_wounds_inputs-0a4f599b.chunk.js";const o=new t,c=new n(s.SpecWarrior,o);o.raid.setPlayer(e.nextEventID(),0,c),new r(document.body,c);
-//# sourceMappingURL=index-c02a3b1c.entry.js.map

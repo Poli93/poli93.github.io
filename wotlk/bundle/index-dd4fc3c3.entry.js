@@ -1,0 +1,2 @@
+import"./index-1cb7fd3b.chunk.js";import{S as e,T as a}from"./detailed_results-690289be.chunk.js";import{S as s,P as n}from"./preset_utils-a2a9e75d.chunk.js";import{a as t}from"./sim-4cb9cccf.chunk.js";import{i as o}from"./healer_roster-43d9489a.chunk.js";import"./totem_inputs-76a11807.chunk.js";const r=new s,i=new n(e.SpecHolyPaladin,r);i.enableHealing(),r.raid.setPlayer(a.nextEventID(),0,i),o(r,e.SpecHolyPaladin),new t(document.body,i);
+//# sourceMappingURL=index-dd4fc3c3.entry.js.map

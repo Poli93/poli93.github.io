@@ -1,2 +1,0 @@
-import"./index-1cb7fd3b.chunk.js";import{S as e,T as s}from"./detailed_results-0e87a834.chunk.js";import{S as n,P as t}from"./preset_utils-480bb951.chunk.js";import{P as r}from"./sim-cf697745.chunk.js";import"./apl_utils-182e3ce6.chunk.js";import"./deep_wounds_inputs-5e26b9ed.chunk.js";const i=new n,o=new t(e.SpecProtectionWarrior,i);o.enableHealing(),i.raid.setPlayer(s.nextEventID(),0,o),new r(document.body,o);
-//# sourceMappingURL=index-a16f0e09.entry.js.map

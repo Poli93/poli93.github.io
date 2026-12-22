@@ -1,2 +1,0 @@
-import"./index-1cb7fd3b.chunk.js";import{S as e,T as s}from"./detailed_results-66ecf659.chunk.js";import{S as t,P as n}from"./preset_utils-d58b83d9.chunk.js";import{b as o}from"./sim-87012c6d.chunk.js";import{i as r}from"./healer_roster-adbc8325.chunk.js";import"./totem_inputs-70d32ed3.chunk.js";const a=new t,i=new n(e.SpecRestorationShaman,a);a.raid.setPlayer(s.nextEventID(),0,i),r(a,e.SpecRestorationShaman),new o(document.body,i);
-//# sourceMappingURL=index-db1cccd3.entry.js.map

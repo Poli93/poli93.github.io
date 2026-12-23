@@ -1,2 +1,0 @@
-import"./index-1cb7fd3b.chunk.js";import{S as s,T as e}from"./detailed_results-18c094e6.chunk.js";import{S as t,P as n}from"./preset_utils-79cd0bb3.chunk.js";import{M as c}from"./sim-23d22ded.chunk.js";import"./suggest_gems_action-c12a1231.chunk.js";import"./apl_utils-72faf77d.chunk.js";const a=new t,i=new n(s.SpecMage,a);a.raid.setPlayer(e.nextEventID(),0,i),new c(document.body,i);
-//# sourceMappingURL=index-c0ebd8e0.entry.js.map
